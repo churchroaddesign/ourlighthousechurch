@@ -1,0 +1,65 @@
+/* mmarx change all 529abb to 000000 */
+/* mmarx change all 00ff00 to aa4400 */
+a, a:hover
+{
+	color: #aa4400;
+}
+.navbar-default{
+	background: #aa4400;
+}
+
+.form-control:focus {
+  border-color: #000000;
+  -webkit-box-shadow: inset 0 1px 1px rgba(0,0,0,.075), 0 0 2px #aa4400;
+          box-shadow: inset 0 1px 1px rgba(0,0,0,.075), 0 0 2px #aa4400;
+}
+
+.service .carousel-indicators .active {
+	background: #aa4400;
+}
+
+.btn-theme {
+	background: #aa4400;
+}
+
+.lb-album li > a span{
+	background: #aa4400;
+	background: -moz-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%, #aa4400 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%,rgba(255,255,255,0.56)), color-stop(100%,#aa4400));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+	background: radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+}
+
+/* begin mmarx */
+.lb-album-ma li > a span{
+	background: #0044aa;
+	background: -moz-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%, #0044aa 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%,rgba(255,255,255,0.56)), color-stop(100%,#0044aa));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#0044aa 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#0044aa 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#0044aa 100%);
+	background: radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#0044aa 100%);
+}
+
+.lb-album-fe li > a span{
+	background: #aa4400;
+	background: -moz-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%, #aa4400 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%,rgba(255,255,255,0.56)), color-stop(100%,#aa4400));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+	background: radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+}
+/* end mmarx */
+
+.lb-overlay{
+	background: #aa4400;
+	background: -moz-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%, #aa4400 100%);
+	background: -webkit-gradient(radial, center center, 0px, center center, 100%, color-stop(0%,rgba(255,255,255,0.56)), color-stop(100%,#aa4400));
+	background: -webkit-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+	background: -o-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+	background: -ms-radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+	background: radial-gradient(center, ellipse cover, rgba(255,255,255,0.56) 0%,#aa4400 100%);
+}
